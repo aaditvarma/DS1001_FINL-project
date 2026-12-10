@@ -1,0 +1,19 @@
+Considering dataset context - 1s
+
+Useful alternatives depend on the target variable and expected tradeoffs, but likely choices are:
+
+Logistic Regression: A strong baseline for binary classification, faster and easier to interpret than kNN.
+Decision Tree: Captures nonlinear relationships and is easy to explain, although it can overfit.
+Random Forest: Usually improves accuracy and robustness by combining many trees, while also providing feature-importance estimates.
+Gradient Boosting Models such as Gradient Boosting or XGBoost: Often perform very well on mixed tabular features, though they require more tuning and may be less interpretable.
+Support Vector Machine: Can model nonlinear boundaries with the RBF kernel, but is slower to train and sensitive to feature scaling.
+Naive Bayes: A fast baseline that can work well with many encoded categorical features, though it assumes feature independence.
+Fairness-aware variants such as Fairlearn ExponentiatedGradient or GridSearch: Useful for reducing demographic disparities while retaining good model performance.
+
+For this project, a practical comparison would be kNN versus logistic regression and random forest, with train/test or cross-validation accuracy plus confusion-matrix and Fairlearn metrics reported for every model.
+
+3:27 PM
+•
+Copilot Fusion (mai-code-2-flash) • 0.1 credits
+•
+4s

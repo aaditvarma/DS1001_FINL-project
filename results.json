@@ -247,12 +247,13 @@
     "eodds_race": 0.6497772061187927
   },
   "versions": {
-    "pandas": "2.2.3",
-    "numpy": "2.3.5",
-    "sklearn": "1.10.0",
-    "fairlearn": "0.15.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
     "seaborn": "0.13.2",
-    "matplotlib": "3.11.2"
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "fairlearn": "0.15.0"
   },
-  "sha256": "04c289642dde6b564bf6bbe9f0c243ebd270ef2b23d1cffb94322d09b5c91fd0"
+  "sha256": "04c289642dde6b564bf6bbe9f0c243ebd270ef2b23d1cffb94322d09b5c91fd0",
+  "execution": "Codespace rerun; 23 code cells, zero errors"
 }
