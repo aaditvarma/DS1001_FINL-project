@@ -1,0 +1,5 @@
+
+.venv/
+data/raw/bank_final.csv
+setup.log
+execution.log
